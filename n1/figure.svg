@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 430" fill="none">
+ <defs>
+  <pattern id="grid" patternUnits="userSpaceOnUse" width="26" height="26"><path d="M0 26V0H26" stroke="#8292a6" stroke-opacity=".18"/></pattern>
+  <radialGradient id="fade"><stop offset=".32" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient>
+  <mask id="m"><ellipse cx="370" cy="221" rx="267" ry="211" fill="url(#fade)"/></mask>
+  <linearGradient id="glass" x1="119" y1="325" x2="555" y2="61" gradientUnits="userSpaceOnUse"><stop stop-color="#95d3d9" stop-opacity=".1"/><stop offset=".3" stop-color="#c4deeb" stop-opacity=".69"/><stop offset=".53" stop-color="#f7dfec" stop-opacity=".48"/><stop offset=".78" stop-color="#bbbfe9" stop-opacity=".56"/><stop offset="1" stop-color="#e7f6f8" stop-opacity=".1"/></linearGradient>
+  <linearGradient id="light" x1="119" y1="325" x2="555" y2="61" gradientUnits="userSpaceOnUse"><stop stop-color="#e9f7fa" stop-opacity="0"/><stop offset=".3" stop-color="#90c6da" stop-opacity=".8"/><stop offset=".56" stop-color="#e9b8d8" stop-opacity=".64"/><stop offset=".8" stop-color="#b6bcec" stop-opacity=".8"/><stop offset="1" stop-color="#c5d9e4" stop-opacity="0"/></linearGradient>
+ </defs>
+ <path d="M75 17H616V426H75z" fill="url(#grid)" mask="url(#m)"/>
+ <g stroke="#8e9eaa" stroke-opacity=".31" stroke-width=".8" stroke-dasharray="3 5"><path d="M134 228h411M365 53v331M249 114l230 230M249 344l230-230"/></g>
+ <g stroke="#a6a6bb" stroke-opacity=".42" stroke-width=".8"><circle cx="365" cy="228" r="127"/><circle cx="365" cy="228" r="146" stroke-dasharray="2 6"/><circle cx="365" cy="228" r="82"/></g>
+ <path d="M117 339C205 338 267 241 340 199c63-36 136-27 207-109-40 84-90 137-168 143-89 7-152 110-262 106Z" fill="url(#glass)" stroke="url(#light)" stroke-width="1.7"/>
+ <path d="M103 346c117 5 171-102 259-130 63-20 121-23 189-133M127 336c90-9 144-95 231-129 67-26 117-21 189-117" stroke="url(#light)" stroke-width="1.05"/>
+ <path d="M138 337c82-12 142-96 223-120 64-20 117-27 174-108" stroke="#fff" stroke-opacity=".85" stroke-width="2"/>
+ <g fill="#a199b2"><circle cx="365" cy="228" r="3"/><circle cx="492" cy="228" r="2"/><circle cx="365" cy="101" r="2"/><circle cx="238" cy="228" r="2"/></g>
+</svg>
